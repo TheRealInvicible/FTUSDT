@@ -93,7 +93,7 @@ contract FTUSDT {
 Create a deployment script (`deploy.js`):
 
 ```javascript
-const TronWeb = require('tronweb');
+const { TronWeb } = require('tronweb');
 const fs = require('fs');
 
 const tronWeb = new TronWeb({

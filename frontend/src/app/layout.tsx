@@ -9,9 +9,22 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "FTUSDT - FLASHTRON USDT Token",
-  description: "A secure and efficient TRC-20 token built on the TRON blockchain",
-  keywords: ["FTUSDT", "FLASHTRON", "TRON", "TRC-20", "Cryptocurrency", "Token"],
+  title: "Usual · FTUSDT Protocol — RWA Stablecoin & Flash DeFi Interface",
+  description:
+    "Decentralized RWA-backed fiat stablecoin issuer redistributing 90% of protocol revenue via USD0, bUSD0 (USD0++), sUSD0, USUALx, and FTUSDT TRON/EVM Smart Contracts.",
+  keywords: [
+    "Usual Protocol",
+    "FTUSDT",
+    "USD0",
+    "bUSD0",
+    "USD0++",
+    "USUAL",
+    "USUALx",
+    "RWA Stablecoin",
+    "Flash Loans",
+    "TRON",
+    "DeFi",
+  ],
 };
 
 export default function RootLayout({

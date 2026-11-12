@@ -1,7 +1,11 @@
 require('dotenv').config();
+const path = require('path');
 const port = process.env.HOST_PORT || 9090;
 
 module.exports = {
+  contracts_directory: path.join(__dirname, 'smartcontracts'),
+  contracts_build_directory: path.join(__dirname, 'build'),
+
   networks: {
     mainnet: {
       // Don't put your private key here:
