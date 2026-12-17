@@ -49,12 +49,12 @@ export function TokenBadge({
     size === 'xs'
       ? 'w-5 h-5 text-[9px]'
       : size === 'sm'
-      ? 'w-6 h-6 text-[10px]'
-      : size === 'md'
-      ? 'w-8 h-8 text-xs'
-      : size === 'lg'
-      ? 'w-10 h-10 text-sm'
-      : 'w-12 h-12 text-base';
+        ? 'w-6 h-6 text-[10px]'
+        : size === 'md'
+          ? 'w-8 h-8 text-xs'
+          : size === 'lg'
+            ? 'w-10 h-10 text-sm'
+            : 'w-12 h-12 text-base';
 
   const clean = symbol.replace(/[^a-zA-Z0-9+]/g, '').toUpperCase();
 
